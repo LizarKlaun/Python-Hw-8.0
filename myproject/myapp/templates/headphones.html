@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Headphones</title>
+</head>
+<body>
+
+{% if headphone %}
+    <h1>{{ headphone.name }}</h1>
+    <p>{{ headphone.info }}</p>
+{% else %}
+    <h1>Модель не знайдена</h1>
+{% endif %}
+
+</body>
+</html>
